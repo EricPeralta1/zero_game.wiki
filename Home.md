@@ -5,11 +5,11 @@ En esta guía, encontrarás toda explicación sobre el funcionamiento de la apli
 
 Para comenzar a navegar, le proporcionamos 3 enlaces para las secciones principales de este repertorio.
 
-[1 | Características del programa](https://github.com/bpiguavep2526-sketch/Kanblue/wiki/CARACTER%C3%8DSTICAS-DEL-PROGRAMA)
+[1 | INFORMACIÓN SOBRE EL PROGRAMA](https://github.com/EricPeralta1/zero_game/wiki/INFORMACI%C3%93N-SOBRE-EL-PROGRAMA)
 
-[2 | Explicación del funcionamiento](https://github.com/bpiguavep2526-sketch/Kanblue/wiki/EXPLICACIONES-DEL-PROGRAMA)
+[2 | Explicación del funcionamiento]
 
-[3 | Despliegue en hosting](https://github.com/bpiguavep2526-sketch/Kanblue/wiki/PROCESO-DE-DESPLIEGUE)
+[3 | Despliegue en hosting]
 
 Gracias por su tiempo.
 
