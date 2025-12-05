@@ -2,7 +2,7 @@
 <img width="125" height="190" alt="nav_icon" src="https://github.com/user-attachments/assets/e4566d08-a0c8-4a44-a9d2-f3c5eb5cd0bc" />
 </div>
 
-## A continuación haremos una guía sobre las distintas pantallas que podrá encontrar en esta aplicación.
+**A continuación haremos una guía sobre las distintas pantallas que podrá encontrar en esta aplicación.**
 
 ***
 
