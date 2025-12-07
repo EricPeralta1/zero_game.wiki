@@ -36,6 +36,31 @@ Tras iniciar sesión exitosamente, el usuario quedará guardado en el AUTH, pudi
 
 Mientras el AUTH esté activo, el Login no será accesible, debido a que la carga de vista por controlador comprueba que no haya una sesión activa (Auth::check()). Y así, se le redirigirá a la Landing Page.
 
+***
+
+### 2. LANDING PAGE
+
+***
+
+### 3. LEVELS
+
+***
+
+### 4. JUEGOS
+
+***
+
+### 5. CLASIFICACIÓN
+
+***
+
+### 6. GESTIÓN DE USUARIOS Y PUNTUACIONES
+
+***
+
+### 7. MÉTRICAS
+
+
 
 
 
