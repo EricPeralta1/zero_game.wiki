@@ -3,13 +3,11 @@
 
 En esta guía, encontrarás toda explicación sobre el funcionamiento de la aplicación, como realiza los procesos y como puedes desplegarla en tu hosting de confianza.
 
-Para comenzar a navegar, le proporcionamos 3 enlaces para las secciones principales de este repertorio.
+Para comenzar a navegar, le proporcionamos 2 enlaces para las secciones principales de este repertorio.
 
 [1 | Información sobre el programa](https://github.com/EricPeralta1/zero_game/wiki/INFORMACI%C3%93N-SOBRE-EL-PROGRAMA)
 
-[2 | Explicación del funcionamiento](https://github.com/EricPeralta1/zero_game/wiki/EXPLICACI%C3%93N-DEL-FUNCIONAMIENTO)
-
-[3 | Despliegue en hosting](https://github.com/EricPeralta1/zero_game/wiki/DESPLIEGUE-WEB)
+[2 | Despliegue en hosting](https://github.com/EricPeralta1/zero_game/wiki/DESPLIEGUE-WEB)
 
 Gracias por su tiempo.
 
