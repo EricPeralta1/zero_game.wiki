@@ -5,11 +5,11 @@ En esta guía, encontrarás toda explicación sobre el funcionamiento de la apli
 
 Para comenzar a navegar, le proporcionamos 3 enlaces para las secciones principales de este repertorio.
 
-[1 | INFORMACIÓN SOBRE EL PROGRAMA](https://github.com/EricPeralta1/zero_game/wiki/INFORMACI%C3%93N-SOBRE-EL-PROGRAMA)
+[1 | Información sobre el programa](https://github.com/EricPeralta1/zero_game/wiki/INFORMACI%C3%93N-SOBRE-EL-PROGRAMA)
 
-[2 | Explicación del funcionamiento]
+[2 | Explicación del funcionamiento](https://github.com/EricPeralta1/zero_game/wiki/EXPLICACI%C3%93N-DEL-FUNCIONAMIENTO)
 
-[3 | Despliegue en hosting]
+[3 | Despliegue en hosting](https://github.com/EricPeralta1/zero_game/wiki/DESPLIEGUE-WEB)
 
 Gracias por su tiempo.
 
